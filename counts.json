@@ -1,6 +1,79 @@
 {
   "version": 1,
-  "published": false,
-  "updatedAt": null,
-  "counts": {}
+  "published": true,
+  "updatedAt": "2026-12-10T12:55:54Z",
+  "counts": {
+    "Architect": {
+      "Level 0": 24,
+      "Level 1": 5,
+      "Level 2": 1,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "BA": {
+      "Level 0": 17,
+      "Level 1": 4,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "Industry": {
+      "Level 0": 0,
+      "Level 1": 804,
+      "Level 2": 268,
+      "Level 3": 0,
+      "Level 4": 1,
+      "Level 5": 4
+    },
+    "Cloud": {
+      "Level 0": 0,
+      "Level 1": 0,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "AI": {
+      "Level 0": 0,
+      "Level 1": 0,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "Claude": {
+      "Level 0": 0,
+      "Level 1": 0,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "Ocean": {
+      "Level 0": 0,
+      "Level 1": 0,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "Agile": {
+      "Level 0": 0,
+      "Level 1": 0,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    },
+    "EM": {
+      "Level 0": 0,
+      "Level 1": 0,
+      "Level 2": 0,
+      "Level 3": 0,
+      "Level 4": 0,
+      "Level 5": 0
+    }
+  }
 }
