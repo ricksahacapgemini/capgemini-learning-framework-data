@@ -4,6 +4,10 @@ This public repository is the shared source for aggregate certification counts d
 
 The app reads `counts.json`. It is currently an unpublished template; approved aggregate counts have not been added.
 
+## Granting edit access
+
+Only approved editors need GitHub write access. The repository owner can add them under **Settings → Collaborators and teams**. Add editors to this data-only repository, not to the Learning Framework application repository.
+
 ## Publishing approved counts
 
 1. Open `counts.json` and choose **Edit this file**.
