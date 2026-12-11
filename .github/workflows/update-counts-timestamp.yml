@@ -1,0 +1,42 @@
+name: Update counts timestamp
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - counts.json
+
+permissions:
+  contents: write
+
+jobs:
+  update-timestamp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update updatedAt
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          path = Path("counts.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          data["updatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+          path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+          PY
+      - name: Commit timestamp
+        run: |
+          if git diff --quiet -- counts.json; then
+            echo "Timestamp is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add counts.json
+          git commit -m "Refresh counts timestamp"
+          git push
